@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Paul Chukwuka
 =========================================================================================================================================
 
-Database Administrator |Data Engineer  | Front-End, Back-End Developer | Open to opportunities
+Database Administrator |Data Engineer  | Front-End, Web Developer | Open to opportunities
 ---------------------------------------------------------------------------------
 
 * 🖥️  See [My portfolio](https://Palasoft.github.io/)
